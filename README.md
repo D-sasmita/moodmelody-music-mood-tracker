@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play">
 </a>
 
-[**Features**](#-features) · [**Screenshots**](#-screenshots) · [**Tech Stack**](#-tech-stack) · [**Setup**](#-getting-started) · [**Roadmap**](#-roadmap)
+[**Features**](#-features) · [**Tech Stack**](#-tech-stack) · [**Setup**](#-getting-started) · [**Roadmap**](#-roadmap)
 
 </div>
 
@@ -42,10 +42,12 @@ MoodMelody is a published Android app that matches how you feel with curated You
 
 ```mermaid
 flowchart LR
-    A[Launch App] --> B[Select Mood]
-    B --> C[Browse Matched Playlists]
-    C --> D[Play on YouTube]
-    C --> E[Save to Favourites]
+ A[Launch App] --> B[Select Mood]
+B --> C[Browse Matched Playlists]
+C --> D[Play on YouTube]
+C --> E[Save to Favourites]
+B --> F[Save Mood to History with Date & Time]
+F --> G[Download Monthly PDF Report]
 ```
 
 ## 🛠️ Tech Stack
@@ -97,20 +99,6 @@ cd moodmelody-music-mood-tracker
 
 Connect a device or start an emulator, then click ▶ **Run**.
 
-## 🗺️ Roadmap
-
-- [ ] AI-based mood detection
-- [ ] Mood analytics dashboard
-- [ ] User authentication
-- [ ] Cloud sync (Firebase)
-- [ ] Dark mode
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a branch: `git checkout -b feature/your-feature-name`
-3. Commit and push your changes
-4. Open a Pull Request
 
 ## 📜 License
 
